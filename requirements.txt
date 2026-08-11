@@ -1,0 +1,10 @@
+python-dotenv
+langchain
+langchain-openai
+langchain-google-genai
+chromadb
+pyautogui
+playwright
+SpeechRecognition
+pyttsx3
+pydantic
